@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0e0e0e;
+  color: #f0f0f0;
+  font-family: 'Syne', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.grid-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 50px 50px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 600px;
+  padding: 40px;
+}
+
+.bear-icon {
+  font-size: 64px;
+  margin-bottom: 30px;
+  filter: drop-shadow(0 0 20px rgba(232, 255, 107, 0.2));
+}
+
+.subtitle {
+  color: #e8ff6b;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin-bottom: 30px;
+}
+
+.url-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.2);
+  padding: 8px 20px;
+  border-radius: 30px;
+  margin-bottom: 40px;
+}
+
+.url-pill .icon {
+  font-size: 14px;
+}
+
+.url-pill #blocked-url {
+  color: #ff6b6b;
+  font-family: 'DM Mono', monospace;
+  font-size: 14px;
+}
+
+.message {
+  color: #888;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.message .highlight {
+  color: #e8ff6b;
+  font-weight: 600;
+}
+
+.timer {
+  color: #e8ff6b;
+  font-family: 'DM Mono', monospace;
+  font-size: 64px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  line-height: 1;
+  margin-bottom: 12px;
+  text-shadow: 0 0 30px rgba(232, 255, 107, 0.3);
+}
+
+.timer-label {
+  color: #444;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  margin-bottom: 40px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: #1e1e1e;
+  margin-bottom: 40px;
+}
+
+.quote {
+  color: #555;
+  font-size: 16px;
+  font-style: italic;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+.author {
+  color: #333;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  margin-top: 12px;
+  font-style: normal;
+}

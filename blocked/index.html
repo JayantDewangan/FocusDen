@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stay in the den. - FocusDen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-overlay"></div>
+  <div class="container">
+    <div class="bear-icon">🐻</div>
+    
+    <div class="subtitle">FOCUSDEN — YOU'RE IN THE ZONE</div>
+    <h1 class="title">Stay in the den.</h1>
+    
+    <div class="url-pill">
+      <span class="icon" style="display:flex; align-items:center;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>
+      </span>
+      <span id="blocked-url">website.com</span>
+    </div>
+    
+    <div class="message">
+      Your focus session is <span class="highlight">active</span>.<br/>
+      This site is blocked.
+    </div>
+    
+    <div class="timer" id="timer">00:00</div>
+    <div class="timer-label">REMAINING IN SESSION</div>
+    
+    <div class="divider"></div>
+    
+    <div class="quote">
+      "Deep work is the ability to focus without distraction."
+      <div class="author">— Cal Newport</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
